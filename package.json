@@ -1,0 +1,21 @@
+{
+  "name": "modeq-overworld-reimagined",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MODEQ: Overworld Reimagined - a Minecraft Bedrock Edition world-generation add-on.",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "generate": "node tools/generate-content.js",
+    "validate": "node tools/validate-json.js",
+    "validate:manifests": "node tools/validate-manifests.js",
+    "validate:assets": "node tools/validate-assets.js",
+    "validate:references": "node tools/validate-references.js",
+    "validate:all": "node tools/validate-all.js",
+    "build": "node tools/build-packs.js",
+    "package": "node tools/package-mcaddon.js",
+    "test": "node tools/validate-all.js && node tools/build-packs.js"
+  }
+}
